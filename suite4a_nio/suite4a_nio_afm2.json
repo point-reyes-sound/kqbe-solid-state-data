@@ -1,0 +1,139 @@
+{
+  "suite": "suite4a_nio",
+  "system": "AFM-II Rock-Salt NiO (4-atom rhombohedral)",
+  "a_cubic_ang": 4.17,
+  "basis": "gth-dzvp-molopt-sr",
+  "pseudo": "gth-pade",
+  "kmesh": [
+    2,
+    2,
+    2
+  ],
+  "nkpts": 8,
+  "nao": 78,
+  "nelec": 48,
+  "exp_ref": {
+    "gap_eV": 4.3,
+    "m_Ni_muB": 1.9,
+    "source": "Sawatzky & Allen PRL 1984 / Cheetham & Hope PRB 1983"
+  },
+  "KPBE_U0": {
+    "E_tot_Eh": -371.22567197206183,
+    "converged": true,
+    "gap_eV": 1.7766673648852738,
+    "m_Ni1_muB": 1.3896258634668532,
+    "m_Ni2_muB": -1.3899472722174961,
+    "m_Ni_abs_muB": 1.3897865678421746
+  },
+  "KUHF": {
+    "E_tot_Eh": -367.6816654852608,
+    "converged": true,
+    "gap_eV": 17.978183565795433,
+    "m_Ni1_muB": 1.8976676330605777,
+    "m_Ni2_muB": -1.8976671117782142,
+    "m_Ni_abs_muB": 1.897667372419396
+  },
+  "k-Q-BECK": {
+    "E_tot_Eh": -367.6820996720223,
+    "E_cumulant_Eh": -0.0004341856472743758,
+    "omega_act_Eh": 0.1747040614249136,
+    "converged": true,
+    "cycles": 65,
+    "commutator_norm_bz": 1.662333574165397e-06,
+    "gap_eV": 16.99050788160614,
+    "m_Ni1_muB": 1.870958174565857,
+    "m_Ni2_muB": -1.8709580069236469,
+    "m_Ni_abs_muB": 1.870958090744752,
+    "tr_delta2_bz": 0.02259330559207017,
+    "tr_delta2_kpts": [
+      0.03644763224233526,
+      0.018279266796442838,
+      0.01827926681636633,
+      0.019516633105954927,
+      0.01827926665351644,
+      0.019516633657430088,
+      0.019516633656576403,
+      0.030911111807939106
+    ],
+    "nelec_trace_error": 7.105427357601002e-15
+  },
+  "keda_partition": {
+    "schema_version": "p3_kqbe_keda_v1",
+    "system_id": "nio_afm2_2x2x2",
+    "method": "k-Q-BECK",
+    "kmesh": [
+      2,
+      2,
+      2
+    ],
+    "nkpts": 8,
+    "nao": 78,
+    "nelec": 48,
+    "E_kin_Eh": 224.67491326879778,
+    "E_ext_Eh": -435.5681918683176,
+    "E_hartree_Eh": 120.45182472801477,
+    "E_exchange_Eh": -37.901618719370596,
+    "E_bgk_coll_Eh": -0.011835195650292007,
+    "E_cumulant_Eh": -0.0004341856472743758,
+    "E_ewald_nuc_Eh": -239.32675769984905,
+    "E_tot_Eh": -367.6820996720223,
+    "sum_rule_error_Eh": 0.0,
+    "nelec_trace": 48.00000000000001,
+    "nelec_trace_error": 7.105427357601002e-15,
+    "tr_delta2_bz": 0.02259330559207017,
+    "commutator_norm_bz": 1.662333574165397e-06,
+    "s_vn_bz": 0.17064483704103675,
+    "s_config_bz": 4.082389232312362,
+    "keda_kinetic_flux_norm": 49.19132308944557,
+    "keda_potential_flux_norm": 29.91826238677381,
+    "cycles": 65,
+    "converged": true
+  },
+  "wall_time_s": 628.8659062909428,
+  "peak_rss_mb": 3498.53125,
+  "bandgap_diagnostic_2x2x2": {
+    "madelung_kmesh_eV": 5.4667085762121115,
+    "madelung_cell_charge_eV": 10.933417152422944,
+    "KUHF_exxdiv_None_indirect_gap_eV": 12.511453671491894,
+    "kQ_BECK_Feff_madelung_free_eV": 11.523799305688064,
+    "kQ_BECK_bare_Fock_madelung_free_eV": 12.420182340286024,
+    "delta_scf_gaps": {
+      "KPBE": {
+        "raw_DeltaSCF_eV": 0.4012627667769916,
+        "MP_screened_eps5.4_eV": 2.4259696468553145,
+        "MP_unscreened_eps1.0_eV": 11.334679919199935
+      },
+      "KUHF": {
+        "raw_DeltaSCF_eV": 1.533896974977703,
+        "MP_screened_eps5.4_eV": 3.5586038550560257,
+        "MP_unscreened_eps1.0_eV": 12.467314127400646
+      },
+      "kQ_BECK": {
+        "raw_DeltaSCF_eV": 1.4253586672176368,
+        "MP_screened_eps5.4_eV": 3.4500655472959596,
+        "MP_unscreened_eps1.0_eV": 12.35877581964058
+      },
+      "cumulant_DeltaSCF_contribution_eV": -0.10853830776200578
+    }
+  },
+  "k-Q-BESC_wannier_2x2x2": {
+    "ni_3d_CAS16e10o": {
+      "E_tot_Eh": -367.6936440929429,
+      "dE_CAS_mEh": -11.978596964578259,
+      "fundamental_gap_eV": 22.84750931866093,
+      "m_Ni_abs_muB": 1.9995829543685955,
+      "tr_delta2": 0.00010099680068101791,
+      "u_ni3d_onsite_eV": 19.686971500298455,
+      "peak_rss_mb": 1355.203125
+    },
+    "ni_3d_o_2p_CAS28e16o": {
+      "E_tot_Eh": -368.22648982927126,
+      "dE_CAS_mEh": -544.8243332929463,
+      "fundamental_gap_eV": 8.894815416398998,
+      "m_Ni_abs_muB": 1.9993535112620255,
+      "tr_delta2": 0.002188221845333171,
+      "u_ni3d_onsite_eV": 21.851976594009972,
+      "peak_rss_mb": 1355.203125
+    }
+  }
+}

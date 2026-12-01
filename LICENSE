@@ -1,0 +1,25 @@
+Dual License for kqbe-solid-state-data (v1.0.0)
+Copyright (c) 2026 Point Reyes Sound, Inc.
+
+1. DATA LICENSE (CC-BY-4.0)
+All archival numerical benchmark datasets (*.json, timings_rss.csv, MANIFEST.sha256)
+in this repository are licensed under the Creative Commons Attribution 4.0
+International License (https://creativecommons.org/licenses/by/4.0/).
+
+2. VERIFICATION & CLIENT SCRIPT LICENSE (MIT)
+Standalone verification and Tier-2 API client scripts (verify_archive.py and
+tier2_live_api/reviewer_api_client.py) are licensed under the MIT License:
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of these standalone scripts to deal in them without restriction, including
+without limitation the rights to use, copy, modify, merge, publish, and
+distribute copies, subject to retaining this copyright and permission notice.
+THE SCRIPTS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+3. RESERVATION OF PATENT AND PROPRIETARY SOLVER RIGHTS
+No license, express or implied, is granted under any patent, patent application,
+or trade secret of Point Reyes Sound, Inc., including Indian Convention Patent
+Application No. IN 202634144024 (filed December 1, 2026), U.S. Provisional
+Patent Application No. US 64/033,274 (filed April 8, 2026), IN 202634135090,
+or IN 202634144016. Proprietary solver kernels (k-QBE-SCF, k-Q-BECK, k-Q-BESC)
+are not included in this repository.

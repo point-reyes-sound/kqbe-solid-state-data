@@ -1,0 +1,67 @@
+{
+  "archive": "kqbe-solid-state-data",
+  "file_count": 15,
+  "files": {
+    ".zenodo.json": {
+      "bytes": 1084,
+      "sha256": "88da39e9f5b09b0d37b2de79907a02e6c215df33fc83e7de9e2dfe89b2c3e9ab"
+    },
+    "CITATION.cff": {
+      "bytes": 817,
+      "sha256": "c65a79e9ef94060205fdbcb6063c7417ff784a669e52084b194bf610d1738911"
+    },
+    "LICENSE": {
+      "bytes": 1400,
+      "sha256": "024ef460263c5f5a26f00a3b3cd5d005c84dd56b9b86949fe838329c7b90ca05"
+    },
+    "MANIFEST.sha256": {
+      "bytes": 1033,
+      "sha256": "9cc6b1b18d0f2a567dfbd28ae7b23165625076d72e9a2445b34518cca2ea61cc"
+    },
+    "README.md": {
+      "bytes": 4653,
+      "sha256": "3ed536f82b93a853c9e4b6425d33bfc5a07be9995716eee3f6f64fc23677cecc"
+    },
+    "suite1_hchain/suite1a_symmetric_stretch.json": {
+      "bytes": 44156,
+      "sha256": "7a8062b7eb21133108b9ae6c7635d99247c68cc271e5d7df7cae74383defc60a"
+    },
+    "suite1_hchain/suite1b_h10_exact_parity.json": {
+      "bytes": 29467,
+      "sha256": "dc7670bcc2c42cd18fe49940ff7f6279b73b44f33c94c7a46840d95063ced7fb"
+    },
+    "suite1_hchain/suite1c_peierls_dimerization.json": {
+      "bytes": 36260,
+      "sha256": "4b5f550cdcad3281707302dc6221fe06cc2c50a5e64c9573d12bff6d6999980b"
+    },
+    "suite2_graphene/suite2_graphene_dirac.json": {
+      "bytes": 44747,
+      "sha256": "230358a72a29491c177a2bf98bd60183de7cbe1302d5f3e54d2727ddc52607c5"
+    },
+    "suite3_eos/suite3_eos_diamond_si.json": {
+      "bytes": 123632,
+      "sha256": "e7c0f0a4f8a54cabc67adc3e446197c771c6bf679b26ec839ba8b610978e096d"
+    },
+    "suite4a_nio/suite4a_nio_afm2.json": {
+      "bytes": 4200,
+      "sha256": "8956c3e869edf6f52dd0781aa19915daee94108ea1786c97ac7bdbed99501f24"
+    },
+    "suite4b_diamond_vacancy/suite4b_diamond_vc0.json": {
+      "bytes": 18675,
+      "sha256": "c1a1d368cb2d809e3a6d1d8b5c789bcdcb8e5df0290293dfb4ed969bfaeedec7"
+    },
+    "tier2_live_api/reviewer_api_client.py": {
+      "bytes": 6054,
+      "sha256": "c20fcd133f381ef3ef5183afca785a669e477c85af36fd6fc557188d510d6957"
+    },
+    "timings_rss.csv": {
+      "bytes": 7325,
+      "sha256": "960387ee8651f3a3206d0ebcf1062680df6e8e913cce6636d7d23ee991f3887d"
+    },
+    "verify_archive.py": {
+      "bytes": 4156,
+      "sha256": "2b8de3ac907a6ad9c3702e85b73c931d420e8a8ebcb65f7fd8e3a7213fa0a1ef"
+    }
+  },
+  "version": "1.0.0"
+}

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this archival dataset or verification suite, please cite the accompanying manuscript and software record."
+title: "kqbe-solid-state-data: Benchmark Observables and Two-Tier Verification Suite for Quantum Boltzmann Equation Static Correlation in Crystalline Solids"
+version: "1.0.0"
+date-released: "2026-12-01"
+authors:
+  - family-names: "Chakraborty"
+    given-names: "Romit"
+    orcid: "https://orcid.org/0000-0002-4638-6346"
+    affiliation: "Point Reyes Sound, Inc."
+repository-code: "https://github.com/point-reyes-sound/kqbe-solid-state-data"
+license: "CC-BY-4.0"
+keywords:
+  - "Quantum Boltzmann Equation"
+  - "Static Correlation"
+  - "Crystalline Solids"
+  - "Mott Transition"
+  - "Graphene"
+  - "Nickel Oxide"
+  - "Diamond NV / VC0 Defect"
+  - "Reduced Density Matrix"
