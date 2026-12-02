@@ -15,8 +15,8 @@
       "sha256": "024ef460263c5f5a26f00a3b3cd5d005c84dd56b9b86949fe838329c7b90ca05"
     },
     "MANIFEST.sha256": {
-      "bytes": 1033,
-      "sha256": "9cc6b1b18d0f2a567dfbd28ae7b23165625076d72e9a2445b34518cca2ea61cc"
+      "bytes": 1421,
+      "sha256": "30e81cfded554634c38860f6e245eec987d472164ada97e6b0843d3c544430f3"
     },
     "README.md": {
       "bytes": 4653,
@@ -35,8 +35,8 @@
       "sha256": "4b5f550cdcad3281707302dc6221fe06cc2c50a5e64c9573d12bff6d6999980b"
     },
     "suite2_graphene/suite2_graphene_dirac.json": {
-      "bytes": 44747,
-      "sha256": "230358a72a29491c177a2bf98bd60183de7cbe1302d5f3e54d2727ddc52607c5"
+      "bytes": 45419,
+      "sha256": "7dc84ed2dc4c984f12a4008dff108788093e0cb358af53480b2d9f430f82d31b"
     },
     "suite3_eos/suite3_eos_diamond_si.json": {
       "bytes": 123632,

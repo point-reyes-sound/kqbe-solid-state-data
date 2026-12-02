@@ -1467,5 +1467,29 @@
       "wall_time_s": 1379.7908295418601,
       "peak_rss_mb": 5717.953125
     }
-  ]
+  ],
+  "kqbesc_sqrt3_gamma_cas6_6": {
+    "system": "sqrt(3) x sqrt(3) R30-deg Graphene (6 C atoms, K/K' folded to Gamma)",
+    "nao": 78,
+    "ncas": 6,
+    "nelecas": 6,
+    "spin_state": "singlet (S=0)",
+    "E_RHF_Eh": -32.985456003938324,
+    "E_CASSCF_6_6_Eh": -33.26024212613537,
+    "dE_CAS_mEh": -274.78612219704246,
+    "dE_CAS_per_2C_mEh": -91.59537406568082,
+    "nat_occ_6_6": [
+      1.9526,
+      1.0001,
+      1.0001,
+      0.9999,
+      0.9999,
+      0.0474
+    ],
+    "Tr_Delta2_kQBESC": 2.09264451271511,
+    "Tr_Delta2_kQBESC_per_2C": 0.6975481709050366,
+    "s2_cas": 1.022709684951259e-10,
+    "casscf_converged": true,
+    "peak_rss_mb": 661.609375
+  }
 }
