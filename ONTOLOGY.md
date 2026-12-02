@@ -6,7 +6,7 @@ Explicit provenance mapping for all figures, tables, Supporting Information audi
 
 > **Quantum Boltzmann Equation for Static Correlation in Crystalline Solids**  
 > Romit Chakraborty, Point Reyes Sound, Inc. (2026)  
-> **GitHub / Zenodo Archive:** `point-reyes-sound/kqbe-solid-state-data` (`v1.0.2`) | **Live Compute Interface:** `https://api.pointreyessound.com/docs`
+> **GitHub / Zenodo Archive:** `point-reyes-sound/kqbe-solid-state-data` (`v1.0.3`) | **Live Compute Interface:** `https://api.pointreyessound.com/docs` | **OpenAPI Schema:** `tier2_live_api/openapi.json`
 
 ---
 

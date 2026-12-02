@@ -1,10 +1,10 @@
 {
-  "title": "kqbe-solid-state-data (v1.0.0): Benchmark Observables and Two-Tier Verification Suite for Quantum Boltzmann Equation Static Correlation in Crystalline Solids",
-  "description": "Tier-1 archival macroscopic observables, Birch-Murnaghan EOS fits, 125-point seven-channel KEDA energy partitions, SHA-256 cryptographic manifests, standalone black-box verification script, and Tier-2 non-invertible FastAPI reviewer verification client for 'Quantum Boltzmann Equation for Static Correlation in Crystalline Solids' (Point Reyes Sound, Inc.; IN 202634144024 / US 64/033,274).",
+  "title": "kqbe-solid-state-data (v1.0.3): Benchmark Observables and Two-Tier Verification Suite for Quantum Boltzmann Equation Static Correlation in Crystalline Solids",
+  "description": "Tier-1 archival macroscopic observables, Birch-Murnaghan EOS fits, 125-point seven-channel KEDA energy partitions, SHA-256 cryptographic manifests, Physics & Dataset Ontology (ONTOLOGY.md, dataset_ontology.png), standalone black-box verification script, and Tier-2 non-invertible FastAPI OpenAPI 3.1 schema (openapi.json) and verification client for 'Quantum Boltzmann Equation for Static Correlation in Crystalline Solids' (Point Reyes Sound, Inc.; IN 202634144024 / US 64/033,274).",
   "upload_type": "dataset",
   "access_right": "open",
   "license": "cc-by-4.0",
-  "version": "1.0.0",
+  "version": "1.0.3",
   "creators": [
     {
       "name": "Chakraborty, Romit",

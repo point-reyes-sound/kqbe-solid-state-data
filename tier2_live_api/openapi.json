@@ -1,0 +1,171 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Point Reyes Sound \u2014 k-QBE / k-Q-BECK / k-Q-BESC Reviewer Verification Gateway",
+    "description": "Tier-2 non-invertible verification API for periodic Bloch-space Quantum Boltzmann benchmarks (IN 202634144024 / US 64/033,274). Returns HMAC-SHA256-signed macroscopic observables only; proprietary solver kernels and internal tensors are never exposed.",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/v1/p3_kqbe/health": {
+      "get": {
+        "summary": "Health",
+        "operationId": "health_v1_p3_kqbe_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "type": "object",
+                  "title": "Response Health V1 P3 Kqbe Health Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/p3_kqbe/evaluate": {
+      "post": {
+        "summary": "Evaluate",
+        "operationId": "evaluate_v1_p3_kqbe_evaluate_post",
+        "parameters": [
+          {
+            "name": "X-Reviewer-Token",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "X-Reviewer-Token"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EvaluateRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response Evaluate V1 P3 Kqbe Evaluate Post"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "EvaluateRequest": {
+        "properties": {
+          "system": {
+            "type": "string",
+            "title": "System",
+            "description": "One of: diamond_eos, diamond_vc0, graphene_dirac, h10_parity, hchain_peierls, hchain_stretch, nio_afm2, silicon_eos"
+          },
+          "parameter": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Parameter",
+            "description": "Optional selector (e.g. R=1.8, mesh=36x36x1, basis=gth-tzvp, state=singlet_1E)"
+          }
+        },
+        "type": "object",
+        "required": [
+          "system"
+        ],
+        "title": "EvaluateRequest"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

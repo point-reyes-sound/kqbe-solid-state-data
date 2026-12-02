@@ -1,34 +1,34 @@
 {
   "archive": "kqbe-solid-state-data",
-  "file_count": 17,
+  "file_count": 18,
   "files": {
     ".zenodo.json": {
-      "bytes": 1084,
-      "sha256": "88da39e9f5b09b0d37b2de79907a02e6c215df33fc83e7de9e2dfe89b2c3e9ab"
+      "bytes": 1177,
+      "sha256": "9598961e303b6d52849e9bed04febd3f37a30d11c748833f2e1736459055e0f4"
     },
     "CITATION.cff": {
       "bytes": 817,
-      "sha256": "c65a79e9ef94060205fdbcb6063c7417ff784a669e52084b194bf610d1738911"
+      "sha256": "c00c6c95fd46d50527e8d119bd368e8ae3a43371d4a177cefea33dfeae80197c"
     },
     "LICENSE": {
       "bytes": 1400,
       "sha256": "024ef460263c5f5a26f00a3b3cd5d005c84dd56b9b86949fe838329c7b90ca05"
     },
     "MANIFEST.sha256": {
-      "bytes": 1586,
-      "sha256": "6f0239afd9f53eb868766b613de40a84a702d1c9d0275fdac4acfcdf629418a0"
+      "bytes": 1680,
+      "sha256": "3c53293ed25a3f0be423f94409f244bd49087e619149c670ed672dd77a227176"
     },
     "ONTOLOGY.md": {
-      "bytes": 6182,
-      "sha256": "aa2abd6736f036d4ea39aa627671608b2afbfa25883722820813335ed15c3e0b"
+      "bytes": 6234,
+      "sha256": "1c3df8c4a1d68c6b94e37992f3f816800a2a139082f3985ab701662a6dd37408"
     },
     "README.md": {
       "bytes": 4861,
-      "sha256": "d916abaa2320098b5fd29fa294263dba23d6556c5f488814dbd8299e9e844d83"
+      "sha256": "225a1b6e07f5865f01f26876a15855b5266d9c41c03c57a7aa9fc04ce94be5b0"
     },
     "dataset_ontology.png": {
-      "bytes": 545052,
-      "sha256": "60c155fb482a621bf3bb17304b1258703efcbd98870b118ff6223d2b98bee180"
+      "bytes": 542931,
+      "sha256": "c13402299aa75e1df515e664c31d499f91f636ebf71076001994e2950f1d7c75"
     },
     "suite1_hchain/suite1a_symmetric_stretch.json": {
       "bytes": 44156,
@@ -57,6 +57,10 @@
     "suite4b_diamond_vacancy/suite4b_diamond_vc0.json": {
       "bytes": 18675,
       "sha256": "c1a1d368cb2d809e3a6d1d8b5c789bcdcb8e5df0290293dfb4ed969bfaeedec7"
+    },
+    "tier2_live_api/openapi.json": {
+      "bytes": 4541,
+      "sha256": "c0fd5eda8adc600883c07e4c3cb1c964d8a94ee7b991a89e0c8a6e35cfc0f13b"
     },
     "tier2_live_api/reviewer_api_client.py": {
       "bytes": 6054,

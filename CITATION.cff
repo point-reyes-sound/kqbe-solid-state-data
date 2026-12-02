@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this archival dataset or verification suite, please cite the accompanying manuscript and software record."
 title: "kqbe-solid-state-data: Benchmark Observables and Two-Tier Verification Suite for Quantum Boltzmann Equation Static Correlation in Crystalline Solids"
-version: "1.0.0"
-date-released: "2026-12-01"
+version: "1.0.3"
+date-released: "2026-12-02"
 authors:
   - family-names: "Chakraborty"
     given-names: "Romit"
