@@ -1,9 +1,13 @@
-# `kqbe-solid-state-data` (`v1.0.0`)
+# `kqbe-solid-state-data` (`v1.0.2`)
 
-**Two-Tier Archival Dataset & Reviewer Verification Suite for:**
+![k-Q-BECK & k-Q-BESC Solid-State Physics & Dataset Ontology](dataset_ontology.png)
+
+**Two-Tier Archival Dataset & Verification Suite for:**
 > **Quantum Boltzmann Equation for Static Correlation in Crystalline Solids**  
 > Romit Chakraborty ([ORCID: 0000-0002-4638-6346](https://orcid.org/0000-0002-4638-6346))  
 > Point Reyes Sound, Inc., San Francisco, California, United States
+
+See **[`ONTOLOGY.md`](ONTOLOGY.md)** for the complete figure-by-figure, table-by-table, and Supporting Information provenance map.
 
 ---
 
